@@ -31,11 +31,11 @@ const Navbar = () => {
           
           <div className="h-6 w-px bg-gray-200 hidden lg:block"></div>
 
-          <Link to="/login" className="text-gray-600 hover:text-primary font-medium transition-colors">
+          <Link to="/auth" className="text-gray-600 hover:text-primary font-medium transition-colors">
             Login
           </Link>
           
-          <Link to="/signup" className="bg-primary text-white px-5 py-2.5 rounded-lg font-medium hover:bg-blue-700 transition-colors shadow-sm cursor-pointer active:scale-95 duration-150 relative overflow-hidden group">
+          <Link to="/auth?mode=signup" className="bg-primary text-white px-5 py-2.5 rounded-lg font-medium hover:bg-blue-700 transition-colors shadow-sm cursor-pointer active:scale-95 duration-150 relative overflow-hidden group">
              <span className="relative z-10">Join Now</span>
              <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
           </Link>

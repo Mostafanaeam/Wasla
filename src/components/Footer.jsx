@@ -36,8 +36,8 @@ const Footer = () => {
               <li><Link to="/" className="text-slate-400 hover:text-primary transition-colors text-sm">Home</Link></li>
               <li><a href="#" className="text-slate-400 hover:text-primary transition-colors text-sm">How it Works</a></li>
               <li><a href="#" className="text-slate-400 hover:text-primary transition-colors text-sm">Check Availability</a></li>
-              <li><Link to="/login" className="text-slate-400 hover:text-primary transition-colors text-sm">Login</Link></li>
-              <li><Link to="/signup" className="text-slate-400 hover:text-primary transition-colors text-sm">Register</Link></li>
+              <li><Link to="/auth" className="text-slate-400 hover:text-primary transition-colors text-sm">Login</Link></li>
+              <li><Link to="/auth?mode=signup" className="text-slate-400 hover:text-primary transition-colors text-sm">Register</Link></li>
             </ul>
           </div>
 
